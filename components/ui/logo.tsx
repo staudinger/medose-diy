@@ -1,7 +1,7 @@
 export const Logo = () => {
 	return (
-		<div className="text-xl font-bold tracking-widest uppercase">
-			medose
+		<div className="text-sm font-bold tracking-widest uppercase flex items-center">
+			m e d o s e
 		</div>
 	);
 };
